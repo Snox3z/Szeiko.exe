@@ -1,0 +1,2 @@
+# Szeiko.exe
+Pc only
